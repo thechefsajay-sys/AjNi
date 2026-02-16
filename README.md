@@ -1,0 +1,2 @@
+# AjNi
+Trading 
